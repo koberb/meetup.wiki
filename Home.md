@@ -11,6 +11,9 @@ Welcome to the Kobe.rb meetup wiki!
 - [[1st 2014.07.30]]
 
 ## 東灘.rb 時代
+- [[2014.07.18]]
+- [[2014.07.02]]
+- [[2014.06.19]]
 
 ## 西脇.rb との共同開催分はこちら
 https://github.com/nishiwaki-higashinadarb/meetup/wiki
