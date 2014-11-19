@@ -17,3 +17,5 @@ Welcome to the Kobe.rb meetup wiki!
 
 ## 西脇.rb との共同開催分はこちら
 https://github.com/nishiwaki-higashinadarb/meetup/wiki
+
+### 2013.03.09 東灘.rbとして発足
