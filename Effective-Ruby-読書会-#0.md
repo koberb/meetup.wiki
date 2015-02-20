@@ -5,7 +5,8 @@
 * 告知: http://nilquebe.blogspot.jp/2015/02/effective-ruby-0.html
 
 ## 当日の情報共有
-- https://effectiverb.slack.com/messages/general/
+- Slackを使用しました
+    - https://effectiverb.slack.com/messages/general/
 
 ## メモ・感想など
 
